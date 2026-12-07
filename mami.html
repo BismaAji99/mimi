@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Beautiful Mami ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 25px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #3b0715, #70152c, #9e263f);
+  color: #fff0f1;
+  overflow-x: hidden;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px 25px;
+  text-align: center;
+  background: rgba(255, 240, 241, 0.96);
+  color: #641329;
+  border: 1px solid #f6c5ce;
+  border-radius: 25px;
+  box-shadow: 0 15px 45px #21030d80;
+  position: relative;
+  z-index: 2;
+}
+
+.top-heart {
+  font-size: 48px;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.15); }
+}
+
+.small-title {
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: #a34b61;
+  margin-top: 15px;
+}
+
+h1 {
+  font-size: 29px;
+  margin: 15px 0;
+  color: #70152c;
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #99566a;
+}
+
+button {
+  margin-top: 22px;
+  padding: 14px 27px;
+  border: none;
+  border-radius: 30px;
+  background: #861b36;
+  color: white;
+  font-size: 14px;
+  font-family: Georgia, serif;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  background: #5b1025;
+  transform: translateY(-2px);
+}
+
+#content {
+  display: none;
+  margin-top: 28px;
+  animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.roses {
+  font-size: 30px;
+  margin: 10px 0 18px;
+  letter-spacing: 5px;
+}
+
+.message {
+  background: #f8e3e7;
+  border: 1px solid #edc0ca;
+  border-radius: 18px;
+  padding: 23px 18px;
+  text-align: left;
+}
+
+.message h2 {
+  text-align: center;
+  font-size: 22px;
+  color: #79162f;
+}
+
+.message p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #713347;
+}
+
+.signature {
+  text-align: center;
+  margin-top: 20px;
+  color: #a13b55;
+  font-style: italic;
+}
+
+.music-title {
+  margin: 25px 0 12px;
+  font-size: 14px;
+  color: #8b2943;
+  line-height: 1.8;
+}
+
+.music-link {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 25px;
+  background: #861b36;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.music-link:hover {
+  background: #5b1025;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #b36b7e;
+}
+
+/* Mawar dan hati yang beterbangan */
+.floating {
+  position: fixed;
+  bottom: -50px;
+  left: var(--x);
+  font-size: var(--size);
+  z-index: 1;
+  pointer-events: none;
+  animation: floatUp var(--duration) ease-out var(--delay) forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(.5) rotate(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-20vh) scale(1.1) rotate(25deg);
+  }
+  100% {
+    transform: translateY(-115vh) scale(.8) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="top-heart">❤️</div>
+
+  <div class="small-title">
+    A LITTLE LETTER FOR SOMEONE SPECIAL
+  </div>
+
+  <h1>For My Online Mami</h1>
+
+  <p class="subtitle">
+    A little something to remind you<br>
+    how much you mean to me.
+  </p>
+
+  <button onclick="openLetter()">
+    Open Your Letter ♡
+  </button>
+
+  <div id="content">
+
+    <div class="roses">🌹 ❤️ 🌹</div>
+
+    <div class="message">
+
+      <h2>Dear Mami, ❤️</h2>
+
+      <p>
+        I just want to say thank you for being more than
+        just an online mom to me. Thank you for being
+        someone I can talk to, laugh with, and feel
+        comfortable around.
+      </p>
+
+      <p>
+        Thank you for taking the role of a mom while
+        also being a wonderful friend. Your kindness,
+        care, and presence mean more to me than words
+        can ever explain.
+      </p>
+
+      <p>
+        Even though we're not together in person,
+        I'm truly grateful that I got to know you.
+        You make the distance feel a little smaller,
+        and I'm so lucky to have you in my life.
+      </p>
+
+      <p>
+        I hope you always remember that you are
+        appreciated, loved, and important to me.
+        Thank you for being you, Mimi. ❤️
+      </p>
+
+      <div class="signature">
+        With lots of love, always. 🌹
+      </div>
+
+    </div>
+
+    <div class="music-title">
+      ♫ A little song for you
+      <br>
+      <strong>BEAUTiFUL — Paul Partohap</strong>
+      <br>
+      <a class="music-link"
+         href="https://open.spotify.com/search/Paul%20Partohap%20BEAUTiFUL"
+         target="_blank"
+         rel="noopener">
+        Play our song ♡
+      </a>
+    </div>
+
+    <div class="footer">
+      Made with love, just for you ❤️
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+let opened = false;
+
+function openLetter() {
+  document.getElementById("content").style.display = "block";
+
+  if (opened) return;
+  opened = true;
+
+  const decorations = ["🌹", "❤️", "💕", "🌹", "💗"];
+
+  for (let i = 0; i < 35; i++) {
+    const item = document.createElement("span");
+
+    item.className = "floating";
+    item.textContent =
+      decorations[Math.floor(Math.random() * decorations.length)];
+
+    item.style.setProperty("--x", Math.random() * 100 + "vw");
+    item.style.setProperty("--size", (20 + Math.random() * 22) + "px");
+    item.style.setProperty("--duration", (4 + Math.random() * 3) + "s");
+    item.style.setProperty("--delay", Math.random() * 1.5 + "s");
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 8500);
+  }
+}
+</script>
+
+</body>
+</html>
